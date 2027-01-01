@@ -1,0 +1,468 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "examples": [
+    {
+      "owner": "arvoframe",
+      "name": "promo-01",
+      "via": "arvoframe",
+      "version": 1,
+      "title": "Arvo Frame 宣传片",
+      "description": "Arvo Frame 产品宣传片",
+      "duration": 34.803,
+      "at": "2026-12-30T05:21:18.761851Z",
+      "models": [
+        "DeepSeek V4.1 Flash"
+      ],
+      "hosted": {
+        "parts": [
+          "edit"
+        ],
+        "files": 19,
+        "bytes": 977660,
+        "manifest": "886b98a27ceac6b476647483d02374b924376c1746b9a60da6221bfa1a47869e",
+        "remixable": true
+      },
+      "repository": {
+        "tag": "assets-20270101",
+        "project": {
+          "bytes": 817903,
+          "sha256": "886b98a27ceac6b476647483d02374b924376c1746b9a60da6221bfa1a47869e"
+        },
+        "unpackedBytes": 977660,
+        "poster": {
+          "bytes": 61419,
+          "sha256": "0baa08a8f6f831275963190d9851db4897ce6fdb5bc7fb96a493c3692706fd3f"
+        },
+        "video": {
+          "bytes": 9248088,
+          "sha256": "4ac0dce1a7a97208f132b3e0b8b1b2af755662fc56a72772b965f586cf076904"
+        }
+      }
+    },
+    {
+      "owner": "arvoframe",
+      "name": "promo-02",
+      "via": "arvoframe",
+      "version": 2,
+      "title": "Arvo Frame · 一句话成片",
+      "description": "一句话成片，每一帧皆可精修。",
+      "duration": 42,
+      "at": "2026-12-30T09:11:57.067856Z",
+      "models": [
+        "GPT-6.3 Astra",
+        "Gemini 4 New"
+      ],
+      "hosted": {
+        "parts": [
+          "edit"
+        ],
+        "files": 13,
+        "bytes": 28337198,
+        "manifest": "8519acc137817a5f8179051b5444ebdfe7c1eb833aed91c50f95222e080b11df",
+        "remixable": true
+      },
+      "repository": {
+        "tag": "assets-20270101",
+        "project": {
+          "bytes": 16174514,
+          "sha256": "8519acc137817a5f8179051b5444ebdfe7c1eb833aed91c50f95222e080b11df"
+        },
+        "unpackedBytes": 28337198,
+        "poster": {
+          "bytes": 38943,
+          "sha256": "cf3061997a362abcd00908a01382ecc7dfa7c810848bba8ea5e2bb636b4798a7"
+        },
+        "video": {
+          "bytes": 9949170,
+          "sha256": "352342cf8197929e59da3bfcf2a96c23c0aabc55496a3adecd75ed1dc54b1ec0"
+        }
+      }
+    },
+    {
+      "owner": "arvoframe",
+      "name": "promo-03",
+      "via": "arvoframe",
+      "version": 1,
+      "title": "花开在重拍",
+      "description": "Arvo Frame 创作示例",
+      "duration": 22.5,
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "at": "2026-12-30T09:32:05.138162Z",
+      "hosted": {
+        "parts": [
+          "edit"
+        ],
+        "files": 25,
+        "bytes": 8726406,
+        "manifest": "925417e9b36a119050f9e1b947a5917032158d89952eb09729027f406740737c",
+        "remixable": true
+      },
+      "repository": {
+        "tag": "assets-20270101",
+        "project": {
+          "bytes": 6189028,
+          "sha256": "925417e9b36a119050f9e1b947a5917032158d89952eb09729027f406740737c"
+        },
+        "unpackedBytes": 8726406,
+        "poster": {
+          "bytes": 126731,
+          "sha256": "cd379daad2f5211f25622b91719a9ef924e51ff531852881948ad34076033b68"
+        },
+        "video": {
+          "bytes": 19140996,
+          "sha256": "d75eab9dfcd938e3deff911e1dae1af1dbcc297666b7ba0bd524c2f183303b24"
+        }
+      }
+    },
+    {
+      "owner": "arvoframe",
+      "name": "promo-04",
+      "via": "arvoframe",
+      "version": 1,
+      "title": "Arvo Frame · 想就做",
+      "description": "把你的想法变成视频。",
+      "duration": 15.4,
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "at": "2026-12-30T10:04:38.807952Z",
+      "hosted": {
+        "parts": [
+          "edit"
+        ],
+        "files": 25,
+        "bytes": 25841253,
+        "manifest": "cbabebbedd17429aadbcf45d95aad50226d6fe9696f1bb872d61ff6823418135",
+        "remixable": true
+      },
+      "repository": {
+        "tag": "assets-20270101",
+        "project": {
+          "bytes": 21418499,
+          "sha256": "cbabebbedd17429aadbcf45d95aad50226d6fe9696f1bb872d61ff6823418135"
+        },
+        "unpackedBytes": 25841253,
+        "poster": {
+          "bytes": 84805,
+          "sha256": "279c26b4f21c2f75f29362e59a7bef803df5a7a4ff92dcb1e839f184fe9437ff"
+        },
+        "video": {
+          "bytes": 2848960,
+          "sha256": "804fed7daea20cbbcd8b64ed10eb28979c865c6eaf55ec2d42313051a8dbb0c7"
+        }
+      }
+    },
+    {
+      "owner": "arvoframe",
+      "name": "promo-05",
+      "via": "arvoframe",
+      "version": 1,
+      "title": "当 AI 剪辑软件开始玩起了动效",
+      "description": "Arvo Frame 动效创作展示",
+      "duration": 14.933333,
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "at": "2026-12-30T11:16:06.047946Z",
+      "hosted": {
+        "parts": [
+          "edit"
+        ],
+        "files": 14,
+        "bytes": 17698004,
+        "manifest": "6fd9c7127d0779c69f563dcfc5a2ce85aba961ba7b8acb1faf305c001577796d",
+        "remixable": true
+      },
+      "repository": {
+        "tag": "assets-20270101",
+        "project": {
+          "bytes": 17441408,
+          "sha256": "6fd9c7127d0779c69f563dcfc5a2ce85aba961ba7b8acb1faf305c001577796d"
+        },
+        "unpackedBytes": 17698004,
+        "poster": {
+          "bytes": 30878,
+          "sha256": "a4bde142533ce2f05bf761851747d235a18609a38e85c0008467aec9b9b101d2"
+        },
+        "video": {
+          "bytes": 5848444,
+          "sha256": "a1267559ebf62e44cdb88266f4ffac37f5473889f58ec9ef54657e4896824c28"
+        }
+      }
+    },
+    {
+      "owner": "arvoframe",
+      "name": "quick-test-01",
+      "via": "arvoframe",
+      "version": 1,
+      "title": "帮我随便做个视频",
+      "description": "一句话生成的创作测试作品。",
+      "duration": 20,
+      "models": [
+        "HY4.1 Flash"
+      ],
+      "at": "2026-12-30T14:58:53.286949+00:00",
+      "hosted": {
+        "parts": [
+          "edit"
+        ],
+        "files": 12,
+        "bytes": 491777,
+        "manifest": "57e3d782e6ec944811ccc34fb139c77ae6fe6049bc785b512ff4302d037920e5",
+        "remixable": true
+      },
+      "repository": {
+        "tag": "assets-20270101",
+        "project": {
+          "bytes": 476656,
+          "sha256": "57e3d782e6ec944811ccc34fb139c77ae6fe6049bc785b512ff4302d037920e5"
+        },
+        "unpackedBytes": 491777,
+        "poster": {
+          "bytes": 23918,
+          "sha256": "0dd8ee1cac866c9999c0d56a30e1ef97ea1449829a041a8fff068e52d6c41976"
+        },
+        "video": {
+          "bytes": 2343386,
+          "sha256": "81dadf8e6f6f4930331a397800ab88bc8be475d79076c58e99a2dbb5131a1995"
+        }
+      }
+    },
+    {
+      "owner": "arvoframe",
+      "name": "quick-test-02",
+      "via": "arvoframe",
+      "version": 1,
+      "title": "AI 做的页面如何更精致",
+      "description": "UI 设计优化口播与动态演示。",
+      "duration": 67.766667,
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "at": "2026-12-30T18:24:46.782Z",
+      "hosted": {
+        "parts": [
+          "edit"
+        ],
+        "files": 32,
+        "bytes": 18486378,
+        "manifest": "7fb053819003632b9f0acf576e53a3411a2e37a9abead61f335cde0d981343d7",
+        "remixable": true
+      },
+      "repository": {
+        "tag": "assets-20270101",
+        "project": {
+          "bytes": 15322941,
+          "sha256": "7fb053819003632b9f0acf576e53a3411a2e37a9abead61f335cde0d981343d7"
+        },
+        "unpackedBytes": 18486378,
+        "poster": {
+          "bytes": 106986,
+          "sha256": "fb7e1b21528e1a44dba42295fd926884358ea24e1a0d7f652844d1265f250e82"
+        },
+        "video": {
+          "bytes": 4351767,
+          "sha256": "672d9618cba762e9d8229bcd91dc564cab91f87df8f09bf22a9356d9f549f0f7"
+        }
+      }
+    },
+    {
+      "owner": "arvoframe",
+      "name": "quick-test-03",
+      "via": "arvoframe",
+      "version": 1,
+      "title": "鹈鹕的骑行日记",
+      "description": "手绘风格的鹈鹕骑车动画。",
+      "duration": 10,
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "at": "2026-12-30T18:27:41.457Z",
+      "hosted": {
+        "parts": [
+          "edit"
+        ],
+        "files": 12,
+        "bytes": 6474755,
+        "manifest": "614211fe5813c3c2618def4ba9851c588a6598e00becd2fbd7898055395fdee2",
+        "remixable": true
+      },
+      "repository": {
+        "tag": "assets-20270101",
+        "project": {
+          "bytes": 5212453,
+          "sha256": "614211fe5813c3c2618def4ba9851c588a6598e00becd2fbd7898055395fdee2"
+        },
+        "unpackedBytes": 6474755,
+        "poster": {
+          "bytes": 65909,
+          "sha256": "0a9af612aa85851246a3c4cc6284538c57e87026167753bb5672bd77521b76c1"
+        },
+        "video": {
+          "bytes": 13701843,
+          "sha256": "6da9055191ea5004683bc6cd0d484dd730ef35f78ce65141f132fe1d98dd75ec"
+        }
+      }
+    },
+    {
+      "owner": "arvoframe",
+      "name": "quick-test-04",
+      "via": "arvoframe",
+      "version": 1,
+      "title": "月核",
+      "description": "月亮其实是一台机器：科幻视觉动画。",
+      "duration": 33,
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "at": "2026-12-30T19:16:42.006Z",
+      "hosted": {
+        "parts": [
+          "edit"
+        ],
+        "files": 15,
+        "bytes": 107426781,
+        "manifest": "6303d8e17b26867d558b3cbb9d8f83a7949f7dafecf78c0508f04ed3e42f2c37",
+        "remixable": true
+      },
+      "repository": {
+        "tag": "assets-20270101",
+        "project": {
+          "bytes": 105238258,
+          "sha256": "6303d8e17b26867d558b3cbb9d8f83a7949f7dafecf78c0508f04ed3e42f2c37"
+        },
+        "unpackedBytes": 107426781,
+        "poster": {
+          "bytes": 66524,
+          "sha256": "b8b7dbc51a8d96d815705562fb719658a70be96e2f270ad1f9d52314213b5479"
+        },
+        "video": {
+          "bytes": 21680372,
+          "sha256": "98d769f5a43c81ab44497d981b66ec33be4d983ea4b3e73efa6c93eaefdd3938"
+        }
+      }
+    },
+    {
+      "owner": "arvoframe",
+      "name": "quick-test-05",
+      "via": "arvoframe",
+      "version": 1,
+      "title": "未来已来",
+      "description": "未来主题的炫技动效短片。",
+      "duration": 90,
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "at": "2026-12-30T19:50:29.165Z",
+      "hosted": {
+        "parts": [
+          "edit"
+        ],
+        "files": 48,
+        "bytes": 159179025,
+        "manifest": "ed8b0a4b859bfab86b3254a24c9a913a87133cdcd6a48f529035cf68ee4e1215",
+        "remixable": true
+      },
+      "repository": {
+        "tag": "assets-20270101",
+        "project": {
+          "bytes": 105123488,
+          "sha256": "ed8b0a4b859bfab86b3254a24c9a913a87133cdcd6a48f529035cf68ee4e1215"
+        },
+        "unpackedBytes": 159179025,
+        "poster": {
+          "bytes": 41264,
+          "sha256": "21d1bc404c356185a689a139ffbfbf2f175e9a051f5182975d7ca226e814504f"
+        },
+        "video": {
+          "bytes": 56425323,
+          "sha256": "c92e389ad0e840775b8f90197b0d193c84bfe7c828e515e61134334ce12441bd"
+        }
+      }
+    },
+    {
+      "owner": "arvoframe",
+      "name": "light-in-frame",
+      "via": "arvoframe",
+      "version": 1,
+      "title": "Arvo Frame · 让想象入镜",
+      "description": "一道光，从沙海、风声到雪山之巅的品牌视觉短片。",
+      "at": "2027-01-01T06:46:33.856931+00:00",
+      "duration": 30.0,
+      "hosted": {
+        "parts": [
+          "edit"
+        ],
+        "files": 52,
+        "bytes": 23644793,
+        "manifest": "e8818b463be94200a716dcc5fc1ee8523cc18920b5cb62639238604fb8ef1322",
+        "remixable": true
+      },
+      "repository": {
+        "tag": "assets-20270101",
+        "project": {
+          "bytes": 18375534,
+          "sha256": "e8818b463be94200a716dcc5fc1ee8523cc18920b5cb62639238604fb8ef1322"
+        },
+        "unpackedBytes": 23644793,
+        "poster": {
+          "bytes": 49958,
+          "sha256": "c7656b379e79c4ae1e5468070b15160bb71458f8a801c743ae45b81d46447d68"
+        },
+        "video": {
+          "bytes": 14616199,
+          "sha256": "2bbd892139ad107b9d51a6399034e3e39c1f110026694496c0cac89af8ee29bf"
+        }
+      }
+    }
+  ],
+  "news": [],
+  "featured": {
+    "shelves": [
+      {
+        "id": "start-here",
+        "title": {
+          "en": "Start here",
+          "zh-CN": "从示例开始"
+        },
+        "text": {
+          "en": "Editable example films",
+          "zh-CN": "可观看、可编辑的示例影片"
+        },
+        "items": [
+          "example:arvoframe/promo-01",
+          "example:arvoframe/promo-02",
+          "example:arvoframe/promo-03",
+          "example:arvoframe/promo-04",
+          "example:arvoframe/promo-05",
+          "example:arvoframe/quick-test-01",
+          "example:arvoframe/quick-test-02",
+          "example:arvoframe/quick-test-03",
+          "example:arvoframe/quick-test-04",
+          "example:arvoframe/quick-test-05",
+          "example:arvoframe/light-in-frame"
+        ]
+      }
+    ],
+    "makers": [],
+    "pins": [],
+    "homeItems": {
+      "films": [
+        "example:arvoframe/promo-01",
+        "example:arvoframe/promo-02",
+        "example:arvoframe/promo-03",
+        "example:arvoframe/promo-04",
+        "example:arvoframe/promo-05",
+        "example:arvoframe/quick-test-01",
+        "example:arvoframe/quick-test-02",
+        "example:arvoframe/quick-test-03",
+        "example:arvoframe/quick-test-04",
+        "example:arvoframe/quick-test-05",
+        "example:arvoframe/light-in-frame"
+      ]
+    }
+  }
+}
